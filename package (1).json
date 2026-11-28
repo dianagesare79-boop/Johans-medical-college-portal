@@ -1,0 +1,8 @@
+{
+  "name": "johans-medical-college-portal",
+  "version": "2.0.1",
+  "private": true,
+  "description": "Student and staff portal for Johans Medical and Health Science Training Institute.",
+  "homepage": "https://www.johansmedicalcollege.ac.ke",
+  "license": "UNLICENSED"
+}
